@@ -1,0 +1,60 @@
+.contenedor {
+    background-color: rgb(255, 0, 93);
+    padding: 30px;
+    text-align: center;
+    font-size: 35px;
+    font-weight: 100;
+}
+body {background-color: rgb(0, 0, 0);
+
+}
+
+.txt-01{
+    color: rgb(117, 230, 255);
+    text-align: center;
+    font-size: 20px;
+}
+
+.txt {
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+.infinito {
+    width: 800px;
+    padding: 305px;
+    text-align: center;
+}
+
+.ojo {
+    width: 800px;
+    padding: 340px;
+    text-align: center;
+}
+
+.contenedor3 {
+    background-color: rgb(255, 255, 255);
+    padding: 35px;
+    text-align: center;
+    font-size: 35px;
+    font-weight: 100;
+}
+
+.a {
+display: block;
+    background-color: #9dd6ff; 
+    color: #ff4674; 
+    font-family: 'Monda', sans-serif;
+    border-radius: 10px;
+    margin: 150px 130px;
+    text-align: center;
+    padding: 30px;
+    line-height: 1.5;
+    text-decoration:none
+    
+}
+  
+a:hover{	
+    background-color:transparent; 
+    border: 2px solid  #ff2d2d; 
+    color: #ff1d7fd3; 
+}
